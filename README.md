@@ -107,4 +107,4 @@ Do not commit:
 ## Support
 
 Website: [moeinmollaee.com](https://moeinmollaee.com)  
-IPPanel: [ippanel.com](https://ippanel.com)
+SMS panel: [smsync.ir](https://smsync.ir/)
