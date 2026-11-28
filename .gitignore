@@ -1,0 +1,36 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Local / secrets — never publish
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+wp-config.php
+
+# Build artifacts (keep local ZIPs off GitHub)
+releases/
+*.zip
+
+# Composer / Node (if added later)
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+yarn.lock
+
+# Logs & caches
+*.log
+.phpunit.result.cache
+.cache/

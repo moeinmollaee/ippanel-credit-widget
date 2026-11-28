@@ -1,0 +1,97 @@
+# Copyright (C) 2026 Moein Mollaee
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: IPPanel Credit Widget 1.0.0\n"
+"Report-Msgid-Bugs-To: https://moeinmollaee.com\n"
+"POT-Creation-Date: 2026-11-28 00:00+0000\n"
+"PO-Revision-Date: 2026-11-28 00:00+0000\n"
+"Last-Translator: Moein Mollaee <https://moeinmollaee.com>\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: ippanel-credit-widget\n"
+
+msgid "IPPanel Credit Settings"
+msgstr "تنظیمات اعتبار ippanel"
+
+msgid "IPPanel Credit"
+msgstr "اعتبار ippanel"
+
+msgid "IPPanel Credit Widget Settings"
+msgstr "تنظیمات ویجت اعتبار ippanel"
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Your IPPanel.com SMS panel username."
+msgstr "نام کاربری پنل پیامکی ippanel.com"
+
+msgid "Password"
+msgstr "رمز عبور"
+
+msgid "Your SMS panel password."
+msgstr "رمز عبور پنل پیامکی"
+
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+msgid "IPPanel SMS panel"
+msgstr "پنل پیامکی ippanel"
+
+msgid "SMS Panel Credit"
+msgstr "اعتبار پنل پیامکی"
+
+msgid "Please enter your SMS panel username and password on the <a href=\"%s\">settings page</a>."
+msgstr "لطفاً از <a href=\"%s\">صفحه تنظیمات</a> نام کاربری و رمز عبور پنل پیامکی را وارد کنید."
+
+msgid "Refresh"
+msgstr "بروزرسانی"
+
+msgid "Top up SMS panel"
+msgstr "شارژ پنل پیامک"
+
+msgid "Username or password is not configured."
+msgstr "نام کاربری یا رمز عبور تنظیم نشده است."
+
+msgid "The cURL extension is not enabled on this server."
+msgstr "افزونه cURL در سرور فعال نیست."
+
+msgid "Could not connect to the SMS service: %s"
+msgstr "خطا در برقراری ارتباط با سامانه پیامک: %s"
+
+msgid "Invalid response received from the server."
+msgstr "پاسخ نامعتبر از سرور دریافت شد."
+
+msgid "%s Rials"
+msgstr "%s ریال"
+
+msgid "- Your credit is running low"
+msgstr "- اعتبار شما رو به پایان هست"
+
+msgid "Could not connect to the SMS service."
+msgstr "خطا در برقراری ارتباط با سامانه پیامک."
+
+msgid "Incorrect username or password."
+msgstr "نام کاربری یا کلمه عبور نادرست می باشد."
+
+msgid "Invalid access."
+msgstr "دسترسی نامعتبر می باشد."
+
+msgid "Insufficient credit."
+msgstr "اعتبار کافی نیست."
+
+msgid "The user account is restricted."
+msgstr "کاربر محدود گردیده است."
+
+msgid "Error code: %s"
+msgstr "خطا با کد: %s"
+
+msgid "Unauthorized access."
+msgstr "دسترسی غیرمجاز"
+
+msgid "Update failed"
+msgstr "خطا در بروزرسانی"
